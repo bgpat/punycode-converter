@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/bgpat/punycode-converter",
   "devDependencies": {
-    "@babel/core": "^8.0.0",
+    "@babel/core": "^8.1.4",
     "@babel/preset-env": "^8.0.0",
     "@eslint/js": "^10.0.0",
     "@vue/component-compiler-utils": "3.3.0",
